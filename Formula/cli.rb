@@ -8,8 +8,8 @@
 class Cli < Formula
   desc "AI business infrastructure from the terminal — CRM, payments, voice AI, agents"
   homepage "https://solidnumber.com/docs/cli"
-  url "https://registry.npmjs.org/@solidnumber/cli/-/cli-2.36.0.tgz"
-  sha256 "c3daf5a244b3a00c1c8ca4be33ef76de17f6bfc1df8ababa097f19bb76a24f51"
+  url "https://registry.npmjs.org/@solidnumber/cli/-/cli-2.37.0.tgz"
+  sha256 "f039c428a921a7c387ebc819e53ee27eda3516c9d9ccc4c8bb5f551f64d8a9e7"
   license "BUSL-1.1"
 
   # solid-cli requires Node 20+. brew installs `node` (current LTS) as
